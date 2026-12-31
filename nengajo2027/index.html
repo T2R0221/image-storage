@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>迎春 2027年 元旦 ひつじ鈴｜T2R0_PAINT</title>
+<meta name="description" content="2027年の年賀状「ひつじ鈴」と、描いていく様子の動画です。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="迎春 2027年 元旦">
+<meta property="og:description" content="年賀状「ひつじ鈴」と、描いていく様子の動画です。">
+<meta property="og:url" content="https://t2r0221.github.io/image-storage/nengajo2027/">
+<meta property="og:image" content="https://t2r0221.github.io/image-storage/nengajo2027/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font-family:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.7}
+main{max-width:1000px;margin:0 auto;padding:20px 16px 48px;display:grid;gap:40px;justify-items:center}
+section{width:100%;max-width:460px}
+img,video{display:block;width:100%;height:auto;background:#fff}
+video{aspect-ratio:9/16;border:1px solid #ddd}
+h1,h2{font-size:1.1rem;margin:0 0 12px;text-align:center}
+.t{display:flex;gap:8px;margin:12px 0 0}
+.t button{flex:1;min-height:48px;font:inherit;font-weight:700;color:#1a1fb8;background:#fff;border:2px solid #1a1fb8;border-radius:6px;cursor:pointer}
+.t button[aria-pressed=true]{color:#fff;background:#1a1fb8}
+a{color:#1a1fb8}
+footer{text-align:center}
+.v{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:820px){main{grid-template-columns:1fr 1fr;align-items:start}footer{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<main>
+<section><h1 class="v">迎春 2027年 元旦</h1><img src="card.jpg" width="1181" height="1748" alt="迎春 2027年 元旦。佐賀県鹿島市、のごみ人形工房のひつじ鈴の絵"></section>
+<section><h2>描いていく様子</h2>
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg" src="迎春2027_ひつじ鈴_31秒_全画面.mp4"></video>
+<div class="t"><button type="button" aria-pressed="true" data-s="迎春2027_ひつじ鈴_31秒_全画面.mp4">31秒</button><button type="button" aria-pressed="false" data-s="迎春2027_ひつじ鈴_15秒_全画面.mp4">15秒</button></div></section>
+<footer><a href="https://www.instagram.com/t2r0_paint">Instagram　T2R0_PAINT</a></footer>
+</main>
+<script>
+const v=document.getElementById('v'),b=[...document.querySelectorAll('.t button')];
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));v.src=x.dataset.s;v.play().catch(()=>{})});
+</script>
+</body>
+</html>
